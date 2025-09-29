@@ -1,0 +1,12 @@
+[
+    {
+        "username": "student1",
+        "password": "$2y$10$...hashed password...",
+        "fullName": "Student One"
+    },
+    {
+        "username": "rashiyaom",
+        "password": "$2y$12$xpxix0bXtzad63lJwE3fOuMWJK.blgaR7I8keW42L4snNp4j8mWNW",
+        "fullName": "Om Rashiya"
+    }
+]
